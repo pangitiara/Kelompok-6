@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b22">
+  <meta name="description" content="TOGA AI membantu mengenali tanaman obat keluarga melalui foto daun.">
+
+  <title>TOGA AI — Botanical Intelligence</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <a href="/" class="brand">
+    <span class="brand-icon">✳</span>
+    <span>TOGA<span class="brand-light">.AI</span></span>
+  </a>
+
+  <div class="nav-right">
+    <span class="status-dot"></span>
+    <span class="nav-status">AI SYSTEM READY</span>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <span></span> BOTANICAL INTELLIGENCE PLATFORM
+      </div>
+
+      <h1>
+        Alam punya<br>
+        rahasia. <em>Kami</em><br>
+        <em>mengenalinya.</em>
+      </h1>
+
+      <p class="hero-description">
+        Kenali tanaman obat keluarga hanya dari satu foto daun.
+        Temukan nama, informasi khasiat, dan cara penggunaan tradisionalnya.
+      </p>
+
+      <a href="#scanner" class="hero-link">
+        Mulai identifikasi <span>↘</span>
+      </a>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-glow"></div>
+      <div class="art-circle circle-one"></div>
+      <div class="art-circle circle-two"></div>
+      <div class="art-label label-top">NATURE / 001</div>
+      <div class="leaf-emoji">🌿</div>
+      <div class="art-label label-bottom">DISCOVER THE POWER OF NATURE</div>
+      <div class="art-stamp">BIO<br>TECH</div>
+    </div>
+
+    <div class="hero-index">
+      01 — 05 <span>PLANT SPECIES</span>
+    </div>
+  </section>
+
+
+  <!-- DAFTAR TANAMAN -->
+  <section class="species-section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow dark-eyebrow">OUR COLLECTION</div>
+        <h2>Kenali koleksi <em>TOGA</em></h2>
+      </div>
+
+      <span class="species-count">
+        0{{ classes|length }} JENIS TANAMAN
+      </span>
+    </div>
+
+    <div class="species-list">
+      {% for c in classes %}
+      <button
+        class="species-pill"
+        type="button"
+        data-plant="{{ c }}"
+      >
+        <span class="pill-dot"></span>
+        {{ c }}
+        <span class="pill-arrow">↗</span>
+      </button>
+      {% endfor %}
+    </div>
+
+    <div id="speciesDetail" class="species-detail" hidden>
+      <button
+        id="closeSpecies"
+        class="close-species"
+        type="button"
+        aria-label="Tutup informasi"
+      >✕</button>
+
+      <div class="eyebrow dark-eyebrow">INFORMASI TANAMAN</div>
+
+      <h3 id="speciesName"></h3>
+      <p id="speciesLatin" class="latin"></p>
+      <p id="speciesPart" class="species-part"></p>
+
+      <h4>Khasiat</h4>
+      <ul id="speciesBenefits"></ul>
+
+      <h4>Cara Penggunaan</h4>
+      <ol id="speciesUsage"></ol>
+
+      <div id="speciesWarning" class="warn"></div>
+    </div>
+  </section>
+
+
+  <!-- SCANNER -->
+  <section class="scanner-section" id="scanner">
+
+    <div class="scanner-intro">
+      <div class="eyebrow dark-eyebrow">THE AI SCANNER</div>
+
+      <h2>
+        Satu foto,<br>
+        <em>banyak pengetahuan.</em>
+      </h2>
+
+      <p>
+        Ambil atau unggah foto daun tanaman.
+        Biarkan TOGA AI membantu mengenalinya.
+      </p>
+
+      <div class="scanner-tip">
+        <span class="tip-icon">✦</span>
+        <div>
+          <b>Tips hasil terbaik</b>
+          <p>
+            Gunakan satu helai daun, pencahayaan cukup,
+            dan latar belakang polos agar bentuk daun terlihat jelas.
+          </p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- KARTU IDENTIFIKASI -->
+    <div class="scanner-card">
+
+      <div class="scanner-card-head">
+        <div>
+          <span class="card-kicker">IDENTIFICATION TOOL</span>
+          <h3>Mulai pemindaian</h3>
+        </div>
+        <span class="scan-number">SCAN / 001</span>
+      </div>
+
+
+      <!-- TAB -->
+      <div class="tabs">
+        <button class="tab active" data-tab="upload" type="button">
+          <span>↑</span> Upload foto
+        </button>
+
+        <button class="tab" data-tab="camera" type="button">
+          <span>◎</span> Kamera
+        </button>
+      </div>
+
+
+      <!-- PANEL UPLOAD -->
+      <div id="tab-upload" class="panel">
+        <label id="dropzone" class="dropzone">
+          <input
+            id="fileInput"
+            type="file"
+            accept="image/*"
+            hidden
+          >
+
+          <span class="upload-icon">↑</span>
+          <strong>Letakkan foto daun di sini</strong>
+          <span class="upload-sub">
+            atau klik untuk memilih gambar dari perangkat
+          </span>
+          <span class="file-types">JPG · PNG · WEBP</span>
+        </label>
+      </div>
+
+
+      <!-- PANEL KAMERA -->
+      <div id="tab-camera" class="panel" hidden>
+
+        <!-- HANYA MUNCUL DI LAPTOP -->
+        <div class="desktop-camera">
+
+          <div class="video-wrap">
+            <video
+              id="video"
+              autoplay
+              playsinline
+              muted
+            ></video>
+
+            <div class="camera-frame"></div>
+          </div>
+
+          <div class="row">
+            <button
+              id="startCam"
+              class="btn secondary"
+              type="button"
+            >
+              Nyalakan Kamera
+            </button>
+
+            <button
+              id="snap"
+              class="btn"
+              type="button"
+              disabled
+            >
+              Ambil Foto
+            </button>
+          </div>
+
+          <p id="camMsg" class="hint"></p>
+        </div>
+
+
+        <!-- HANYA MUNCUL DI HP -->
+        <div class="mobile-camera">
+          <label class="btn secondary mobile-cam">
+            <span>◉</span> Ambil Foto dengan Kamera HP
+
+            <input
+              id="captureInput"
+              type="file"
+              accept="image/*"
+              capture="environment"
+              hidden
+            >
+          </label>
+
+          <p class="hint">
+            Tekan tombol untuk membuka kamera HP dan mengambil foto daun.
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- PREVIEW FOTO -->
+      <div id="previewBox" class="preview-box" hidden>
+        <div class="preview-heading">
+          <span>PHOTO PREVIEW</span>
+          <span class="preview-ready">● SIAP DIANALISIS</span>
+        </div>
+
+        <img
+          id="preview"
+          alt="Pratinjau foto tanaman"
+        >
+
+        <button id="analyze" class="btn big" type="button">
+          Identifikasi tanaman <span>→</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- HASIL IDENTIFIKASI -->
+  <section id="result" class="result-card" hidden></section>
+
+
+  <!-- CARA KERJA -->
+  <section class="how-section">
+    <div class="eyebrow dark-eyebrow">SIMPLE PROCESS</div>
+
+    <h2>Tiga langkah <em>mudah.</em></h2>
+
+    <div class="steps">
+      <article class="step">
+        <span class="step-number">01</span>
+        <div class="step-icon">▧</div>
+        <h3>Pilih foto</h3>
+        <p>Unggah foto daun atau gunakan kamera perangkatmu.</p>
+      </article>
+
+      <article class="step">
+        <span class="step-number">02</span>
+        <div class="step-icon">⌕</div>
+        <h3>AI mengenali</h3>
+        <p>Model AI menganalisis karakteristik visual daun.</p>
+      </article>
+
+      <article class="step">
+        <span class="step-number">03</span>
+        <div class="step-icon">✳</div>
+        <h3>Temukan informasi</h3>
+        <p>Lihat hasil identifikasi dan informasi tanaman.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+  <a href="/" class="brand footer-brand">
+    <span class="brand-icon">✳</span>
+    TOGA<span class="brand-light">.AI</span>
+  </a>
+
+  <p>Menjelajahi pengetahuan tanaman obat keluarga.</p>
+
+  <p class="disclaimer">
+    Informasi bersifat edukasi berdasarkan penggunaan tradisional
+    dan bukan pengganti diagnosis atau pengobatan dari tenaga kesehatan.
+  </p>
+
+  <span class="copyright">BOTANICAL INTELLIGENCE · 2026</span>
+</footer>
+
+
+<canvas id="canvas" hidden></canvas>
+
+<script id="toga-data" type="application/json">
+  {{ info|tojson }}
+</script>
+
+<script>
+  window.TOGA_INFO = JSON.parse(
+    document.getElementById("toga-data").textContent
+  );
+</script>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>

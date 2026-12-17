@@ -1,0 +1,5 @@
+{
+  "conf_threshold": 0.60,
+  "sim_threshold": 0.65,
+  "percentile": 3
+}

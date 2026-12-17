@@ -1,0 +1,24 @@
+conf_threshold=0.9275  sim_threshold=0.7491
+Data uji TOGA : 87.8% diterima (230/262)
+Data OOD      : 57.9% ditolak (11/19)
+
+DETAIL HASIL SETIAP GAMBAR OOD:
+buah_jambu biji.jpg | Prediksi: Jeruk Nipis | Confidence: 0.7296 | Similarity: 0.6237 | Status: DITOLAK | Alasan: confidence rendah, similarity rendah
+bunga_kembang sepatu.jpg | Prediksi: Lidah Buaya | Confidence: 0.6750 | Similarity: 0.6640 | Status: DITOLAK | Alasan: confidence rendah, similarity rendah
+daun_alpukat.jpg | Prediksi: Kemangi | Confidence: 0.9832 | Similarity: 0.8036 | Status: DITERIMA | Alasan: -
+daun_belewah.jpg | Prediksi: Sirih | Confidence: 0.8459 | Similarity: 0.7019 | Status: DITOLAK | Alasan: confidence rendah, similarity rendah
+daun_buah mangga.jpg | Prediksi: Jambu Biji | Confidence: 0.9883 | Similarity: 0.7989 | Status: DITERIMA | Alasan: -
+daun_cabe ijo.jpg | Prediksi: Kemangi | Confidence: 0.7007 | Similarity: 0.8123 | Status: DITOLAK | Alasan: confidence rendah
+daun_cabe kriting.jpg | Prediksi: Kemangi | Confidence: 0.9947 | Similarity: 0.8145 | Status: DITERIMA | Alasan: -
+daun_cabe rawit.jpg | Prediksi: Sirih | Confidence: 0.6576 | Similarity: 0.8280 | Status: DITOLAK | Alasan: confidence rendah
+daun_hati.jpg | Prediksi: Sirih | Confidence: 0.9094 | Similarity: 0.8259 | Status: DITOLAK | Alasan: confidence rendah
+daun_janda bolong.jpg | Prediksi: Sirih | Confidence: 0.9985 | Similarity: 0.7051 | Status: DITOLAK | Alasan: similarity rendah
+daun_jeruk kunci.jpg | Prediksi: Kemangi | Confidence: 0.9979 | Similarity: 0.8047 | Status: DITERIMA | Alasan: -
+daun_keladi.jpg | Prediksi: Sirih | Confidence: 0.9897 | Similarity: 0.6270 | Status: DITOLAK | Alasan: similarity rendah
+daun_kembang sepatu.jpg | Prediksi: Sirih | Confidence: 0.8440 | Similarity: 0.7368 | Status: DITOLAK | Alasan: confidence rendah, similarity rendah
+daun_lidah buaya.jpg | Prediksi: Lidah Buaya | Confidence: 0.9999 | Similarity: 0.7815 | Status: DITERIMA | Alasan: -
+daun_lidah mertua.jpg | Prediksi: Lidah Buaya | Confidence: 0.9999 | Similarity: 0.7742 | Status: DITERIMA | Alasan: -
+daun_mangkok.jpg | Prediksi: Jeruk Nipis | Confidence: 0.9612 | Similarity: 0.7586 | Status: DITERIMA | Alasan: -
+daun_philo brekele_.jpg | Prediksi: Sirih | Confidence: 0.8907 | Similarity: 0.7893 | Status: DITOLAK | Alasan: confidence rendah
+daun_pisang.jpg | Prediksi: Lidah Buaya | Confidence: 0.9794 | Similarity: 0.6464 | Status: DITOLAK | Alasan: similarity rendah
+daun_sri gading.jpg | Prediksi: Sirih | Confidence: 0.9954 | Similarity: 0.8187 | Status: DITERIMA | Alasan: -

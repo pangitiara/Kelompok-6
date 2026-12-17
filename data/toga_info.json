@@ -1,0 +1,74 @@
+{
+  "Jambu Biji": {
+    "nama_latin": "Psidium guajava L.",
+    "bagian": "Daun dan buah",
+    "khasiat": [
+      "Daun secara tradisional dipakai untuk membantu meredakan diare ringan.",
+      "Buahnya kaya vitamin C sehingga membantu menjaga daya tahan tubuh.",
+      "Rebusan daun dipakai sebagai obat kumur tradisional untuk membantu meredakan sariawan ringan."
+    ],
+    "cara_penggunaan": [
+      "Cuci 5–7 lembar daun muda, rebus dengan 2 gelas air hingga tersisa sekitar 1 gelas.",
+      "Saring, lalu minum hangat 2 kali sehari.",
+      "Untuk kumur, gunakan rebusan yang sudah dingin."
+    ],
+    "peringatan": "Jika diare berlanjut lebih dari 2 hari atau disertai demam dan lemas, segera ke fasilitas kesehatan."
+  },
+  "Jeruk Nipis": {
+    "nama_latin": "Citrus aurantiifolia (Christm.) Swingle",
+    "bagian": "Buah dan daun",
+    "khasiat": [
+      "Air perasan buah secara tradisional dipakai untuk membantu meredakan batuk.",
+      "Sumber vitamin C yang membantu menjaga daya tahan tubuh."
+    ],
+    "cara_penggunaan": [
+      "Peras 1–2 buah jeruk nipis, campur dengan 1–2 sendok makan madu atau kecap manis dan sedikit air hangat.",
+      "Minum 2–3 kali sehari."
+    ],
+    "peringatan": "Bersifat asam, hati-hati bagi penderita maag/asam lambung. Madu tidak boleh diberikan kepada bayi di bawah 1 tahun."
+  },
+  "Kemangi": {
+    "nama_latin": "Ocimum americanum L.",
+    "bagian": "Daun",
+    "khasiat": [
+      "Daun segar secara tradisional dipakai untuk membantu meredakan perut kembung.",
+      "Dipakai sebagai penyegar napas dan penghilang bau badan ringan.",
+      "Secara tradisional dipercaya membantu melancarkan ASI."
+    ],
+    "cara_penggunaan": [
+      "Konsumsi satu genggam daun segar sebagai lalapan.",
+      "Atau seduh sekitar 10 lembar daun dengan 1 gelas air panas, tutup 10 menit, saring, lalu minum hangat."
+    ],
+    "peringatan": "Ibu hamil dan menyusui sebaiknya berkonsultasi dahulu sebelum memakai dalam jumlah besar."
+  },
+  "Lidah Buaya": {
+    "nama_latin": "Aloe vera (L.) Burm.f.",
+    "bagian": "Gel dari pelepah daun",
+    "khasiat": [
+      "Gel bening membantu menenangkan luka bakar ringan dan kulit terbakar sinar matahari.",
+      "Membantu melembapkan kulit.",
+      "Dipakai tradisional untuk merawat kulit kepala dan rambut."
+    ],
+    "cara_penggunaan": [
+      "Potong pelepah, buang duri di tepinya, lalu tegakkan ±10–15 menit agar getah kuning menetes keluar.",
+      "Kupas, ambil gel bening, cuci bersih.",
+      "Oleskan tipis pada kulit yang bersih 1–2 kali sehari."
+    ],
+    "peringatan": "Getah kuning di bawah kulit pelepah bersifat pencahar kuat, jangan dioleskan ke luka terbuka. Lakukan uji tempel dulu. Luka bakar luas atau melepuh harus diperiksakan ke dokter."
+  },
+  "Sirih": {
+    "nama_latin": "Piper betle L.",
+    "bagian": "Daun",
+    "khasiat": [
+      "Rebusan daun dipakai sebagai antiseptik tradisional untuk berkumur, membantu mengurangi bau mulut dan menyegarkan gusi.",
+      "Dipakai tradisional untuk membasuh area luar kewanitaan guna membantu mengurangi keputihan ringan.",
+      "Dipakai tradisional untuk membersihkan luka ringan."
+    ],
+    "cara_penggunaan": [
+      "Rebus 4–6 lembar daun sirih dalam 2 gelas air selama ±10 menit.",
+      "Dinginkan dan saring.",
+      "Gunakan untuk berkumur 2–3 kali sehari atau untuk membasuh bagian luar tubuh."
+    ],
+    "peringatan": "Air rebusan tidak untuk diminum dalam jumlah banyak. Hindari kebiasaan mengunyah sirih jangka panjang karena berisiko bagi kesehatan mulut."
+  }
+}

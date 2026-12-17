@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+  Jambu Biji     1.0000    1.0000    1.0000        52
+ Jeruk Nipis     1.0000    1.0000    1.0000        53
+     Kemangi     1.0000    1.0000    1.0000        52
+ Lidah Buaya     1.0000    1.0000    1.0000        52
+       Sirih     1.0000    1.0000    1.0000        53
+
+    accuracy                         1.0000       262
+   macro avg     1.0000    1.0000    1.0000       262
+weighted avg     1.0000    1.0000    1.0000       262
