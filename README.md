@@ -1,5 +1,9 @@
 # Kelompok-6
 ## Mata Kuliah: Pengenalan Pola
+## Anggota Kelompok: ## 
+Marsha Sabrina Alexandra (09011282429092)
+Nurul A'ina Mardhiyah (09011282429093)
+Pangi Tiara (09011282429098)
 
 # Sistem Identifikasi 5 Jenis Tanaman Obat Keluarga (TOGA) Menggunakan MobileNetV2
 
